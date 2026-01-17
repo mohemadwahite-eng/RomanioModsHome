@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROMANIO PREMIUM - LIVE HACK ACCESS</title>
+    <style>
+        :root {
+            --neon-green: #00ff41;
+            --dark-bg: #000000;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--dark-bg);
+            color: var(--neon-green);
+            font-family: 'Courier New', Courier, monospace;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Matrix Background Effect */
+        #matrix-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.15;
+            font-size: 20px;
+            overflow: hidden;
+        }
+
+        .screen {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        .active {
+            display: flex;
+        }
+
+        /* Screen 1 Styling */
+        #screen1 {
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        .blink {
+            animation: blinker 1s linear infinite;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+
+        /* Screen 2 Styling (Loading) */
+        .progress-container {
+            width: 100%;
+            border: 1px solid var(--neon-green);
+            height: 20px;
+            margin: 20px 0;
+            position: relative;
+        }
+
+        .progress-bar {
+            width: 0%;
+            height: 100%;
+            background-color: var(--neon-green);
+            box-shadow: 0 0 10px var(--neon-green);
+        }
+
+        /* Screen 3 Styling (Main Menu) */
+        .panel {
+            border: 2px solid var(--neon-green);
+            border-radius: 15px;
+            padding: 20px;
+            background: rgba(0, 20, 0, 0.9);
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.5);
+            width: 100%;
+        }
+
+        .status-box {
+            border: 1px solid var(--neon-green);
+            padding: 10px;
+            text-align: left;
+            font-size: 12px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .grid-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            border: 1px solid var(--neon-green);
+            padding: 10px;
+            color: var(--neon-green);
+            text-decoration: none;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border-radius: 8px;
+            transition: 0.3s;
+            background: transparent;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            background: var(--neon-green);
+            color: black;
+            box-shadow: 0 0 15px var(--neon-green);
+        }
+
+        .btn-full {
+            grid-column: span 2;
+        }
+
+        .btn-large {
+            margin-top: 10px;
+            padding: 15px;
+            font-weight: bold;
+            font-size: 18px;
+            border-radius: 20px;
+        }
+
+        h1 { font-size: 24px; margin: 0; letter-spacing: 2px; }
+        h2 { font-size: 12px; margin-top: 5px; opacity: 0.8; }
+    </style>
+</head>
+<body>
+
+    <div id="matrix-bg"></div>
+
+    <div id="screen1" class="screen active" onclick="goToLoading()">
+        <h2 class="blink">[ PRESS ANY KEY ]</h2>
+        <h1 style="margin-top: 20px;">INITIATING ROOT ACCESS SCAN...</h1>
+        <p style="font-size: 10px; margin-top: 10px;">(CLICK TO OVERRIDE SECURE BOOT)</p>
+    </div>
+
+    <div id="screen2" class="screen">
+        <h3>PLEASE WAIT, DEAR VIP USER</h3>
+        <div class="progress-container">
+            <div id="bar" class="progress-bar"></div>
+        </div>
+        <p id="loading-text">INITIATING SECURE PROTOCOL...</p>
+    </div>
+
+    <div id="screen3" class="screen">
+        <div class="panel">
+            <h1>ROMANIO MODS</h1>
+            <h2>LIVE HACK ACCESS</h2>
+            
+            <div class="status-box">
+                <div>[*] ESTABLISHING SECURE SHELL</div>
+                <div>[+] INJECTING PAYLOAD</div>
+                <div>[✓] ACCESS GRANTED</div>
+                <div>[✓] CONNECTION SECURED</div>
+            </div>
+
+            <div class="grid-buttons">
+                <a href="https://t.me/+RXTeT_mb_qliNmM0" class="btn">TELEGRAM 💬</a>
+                <a href="https://www.youtube.com/@RO_5J" class="btn">YOUTUBE 🎞️</a>
+                <a href="https://roamniodawnlod.edgeone.app/" class="btn">DOWNLOAD ⬇️</a>
+                <a href="https://t.me/romaniomodsfile/7" class="btn">OBB FILE 📁</a>
+                <a href="https://youtu.be/OIQSN51CRho?si=gn1qKKn2hcsp1fT9" class="btn btn-full">SETUP-VIDEO ⚙️</a>
+            </div>
+
+            <a href="https://gitkeylinkromanio.edgeone.app/" class="btn btn-large">GET KEY 🔑</a>
+        </div>
+    </div>
+
+    <script>
+        // Matrix Background Animation
+        const matrixBg = document.getElementById('matrix-bg');
+        const characters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&*";
+        for(let i=0; i<100; i++) {
+            let span = document.createElement('span');
+            span.style.position = 'absolute';
+            span.style.left = Math.random() * 100 + 'vw';
+            span.style.top = Math.random() * 100 + 'vh';
+            span.innerText = characters[Math.floor(Math.random() * characters.length)];
+            matrixBg.appendChild(span);
+        }
+
+        function goToLoading() {
+            document.getElementById('screen1').classList.remove('active');
+            document.getElementById('screen2').classList.add('active');
+            
+            let width = 0;
+            const bar = document.getElementById('bar');
+            const text = document.getElementById('loading-text');
+            
+            const interval = setInterval(() => {
+                if (width >= 100) {
+                    clearInterval(interval);
+                    text.innerText = "[✓] TUNNEL ESTABLISHED";
+                    setTimeout(() => {
+                        goToMain();
+                    }, 1000);
+                } else {
+                    width++;
+                    bar.style.width = width + '%';
+                    if(width === 40) text.innerText = "AUTHENTICATING USER...";
+                    if(width === 80) text.innerText = "TUNNELING DATA...";
+                }
+            }, 30);
+        }
+
+        function goToMain() {
+            document.getElementById('screen2').classList.remove('active');
+            document.getElementById('screen3').classList.add('active');
+        }
+
+        // Listen for any key press on screen 1
+        window.addEventListener('keydown', () => {
+            if(document.getElementById('screen1').classList.contains('active')) {
+                goToLoading();
+            }
+        });
+    </script>
+</body>
+</html>
